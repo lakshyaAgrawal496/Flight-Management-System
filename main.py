@@ -116,3 +116,4 @@ if curr.role == "admin":
         admin_menu()
 elif curr.role == "passenger":
         passenger_menu()
+
