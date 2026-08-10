@@ -84,4 +84,4 @@ def login():
         raise InvalidCredentialsError("ERROR : Invalid credentials.\n")
 
 def logout():
-    print("Logged out successfully.")
+    print("User logged out successfully.")
